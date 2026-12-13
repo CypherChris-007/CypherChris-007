@@ -118,7 +118,7 @@ I bring two internships of hands-on IT experience — high-volume helpdesk resol
 
 <div align="center">
 
-`[Repo]`
+[**Repo**]([https://github.com/UTSA-CS-3443/DomoDomo](https://github.com/CypherChris-007/pyhton-Projects-26))
 
 </div>
 
@@ -163,12 +163,12 @@ I bring two internships of hands-on IT experience — high-volume helpdesk resol
 
 | | |
 |---|---|
-| **Architecture & Technical Value** | Led a 3-person team through a full JavaFX build of a Tamagotchi-style CRUD task manager, with file-backed data persistence and structured Git branch workflows. Personally engineered the FXML-based edit interface and persistence layer. |
-| **Impact** | Reduced post-release defects by designing an intuitive JavaFX interface and validating core CRUD operations through structured manual test cases, while maintaining code integrity across parallel workstreams via resolved merge conflicts. |
+| **Architecture & Technical Value** | Led a 4-person team during the 24-hour RowdyHacks hackathon to build a three-stage JavaFX/FXML heist simulator using an MVC architecture, AnimationTimer loops, and custom CSS styling, managing milestones and the Git/GitHub workflow while pivoting from hardware inputs to responsive desktop controls. |
+| **Impact** | Delivered a cohesive multi-stage desktop game within a 24-hour sprint—translating safe-cracking, lockpicking, and laser-grid mechanics into smooth keyboard and mouse gameplay with audiovisual cues while maintaining clean team coordination and version control. |
 
 <div align="center">
 
-[**Repo**](https://github.com/UTSA-CS-3443/DomoDomo)
+[**Devpost**]([https://github.com/UTSA-CS-3443/DomoDomo](https://devpost.com/software/bit-bandits))
 
 </div>
 
