@@ -152,12 +152,12 @@ I bring two internships of hands-on IT experience — high-volume helpdesk resol
 ---
 
 <details>
-<summary><strong>🐾 DomoDomo — Task Manager App</strong> &nbsp;·&nbsp; <em>Dec 2025</em></summary>
+<summary><strong>🕵️ Bit-Bandits — 3-Stage Heist Simulator</strong> &nbsp;·&nbsp; <em>Oct 2026</em></summary>
 <br>
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/-Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaFX](https://img.shields.io/badge/-JavaFX-10B981?style=for-the-badge) ![Git](https://img.shields.io/badge/-Git-1E293B?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaFX](https://img.shields.io/badge/-JavaFX-10B981?style=for-the-badge) ![FXML](https://img.shields.io/badge/-FXML-1E293B?style=for-the-badge) ![CSS](https://img.shields.io/badge/-CSS-0284C7?style=for-the-badge&logo=css3&logoColor=white) ![Git](https://img.shields.io/badge/-Git-1E293B?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -168,9 +168,11 @@ I bring two internships of hands-on IT experience — high-volume helpdesk resol
 
 <div align="center">
 
-[**Devpost**]([https://github.com/UTSA-CS-3443/DomoDomo](https://devpost.com/software/bit-bandits))
+[**Devpost**](https://devpost.com/software/bit-bandits)
 
 </div>
+
+</details>
 
 </details>
 
